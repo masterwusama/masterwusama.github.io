@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T11:56:05+08:00",
+ "updated_at": "2026-12-02T20:04:44+08:00",
  "products": [
   {
    "id": "carbendazim",
@@ -964,6 +964,12 @@
     },
     {
      "date": "2026-11-30",
+     "price": 40000.0,
+     "source": "sunsirs",
+     "note": "苏州市森菲达化工有限公司"
+    },
+    {
+     "date": "2026-12-02",
      "price": 40000.0,
      "source": "sunsirs",
      "note": "苏州市森菲达化工有限公司"
@@ -2287,6 +2293,18 @@
      "price": 55000.0,
      "source": "sunsirs",
      "note": "佳恩化学（山东）有限公司"
+    },
+    {
+     "date": "2026-12-01",
+     "price": 55000.0,
+     "source": "sunsirs",
+     "note": "佳恩化学（山东）有限公司"
+    },
+    {
+     "date": "2026-12-02",
+     "price": 55000.0,
+     "source": "sunsirs",
+     "note": "佳恩化学（山东）有限公司"
     }
    ]
   },
@@ -2407,12 +2425,6 @@
      "price": 15000.0,
      "source": "sunsirs",
      "note": "安徽中兴化工科技有限公司"
-    },
-    {
-     "date": "2026-11-01",
-     "price": 8800.0,
-     "source": "sunsirs",
-     "note": "聊城芫泽化工"
     },
     {
      "date": "2026-11-02",
@@ -2593,6 +2605,12 @@
      "price": 8800.0,
      "source": "sunsirs",
      "note": "聊城芫泽化工"
+    },
+    {
+     "date": "2026-12-02",
+     "price": 9300.0,
+     "source": "sunsirs",
+     "note": "山东佳铭化工"
     }
    ]
   },
