@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T15:40:57+08:00",
+ "updated_at": "2026-12-23T04:04:14+08:00",
  "products": [
   {
    "id": "carbendazim",
@@ -2569,12 +2569,6 @@
      "price": 15000.0,
      "source": "sunsirs",
      "note": "安徽中兴化工科技有限公司"
-    },
-    {
-     "date": "2026-11-22",
-     "price": 8800.0,
-     "source": "sunsirs",
-     "note": "山东佳铭化工"
     },
     {
      "date": "2026-11-23",
